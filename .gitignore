@@ -1,0 +1,25 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Système d'exploitation ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Fichiers temporaires & Logs ---
+*.log
+*.tmp
+*.bak
+*.old
+*.aux
+*.out
+*.toc
+*.gz
+
+# User specific environment files
+*.user
+*.env
+*.local
