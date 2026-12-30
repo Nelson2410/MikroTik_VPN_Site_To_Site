@@ -518,13 +518,10 @@ Passionné de réseaux et de cybersécurité, ce projet fait partie de mon parco
 Pour toute question ou problème :
 1. Ouvrir une [issue GitHub](https://github.com/Nelson2410/MikroTik_VPN_Site_To_Site/issues)
 2. Consulter la [documentation](#-documentation)
-3. Me contacter par [email](mailto:nelson.bandos@proton.me)
 
 ---
 
 <div align="center">
-
-**Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile ! ⭐**
 
 Nelson Bandos | Janvier 2026
 
