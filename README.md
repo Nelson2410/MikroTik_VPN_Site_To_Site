@@ -1,4 +1,4 @@
-# 🔐 Lab VPN Site-to-Site avec MikroTik sous EVE-NG
+# Lab VPN Site-to-Site avec MikroTik sous EVE-NG
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MikroTik](https://img.shields.io/badge/MikroTik-CHR%20v8-red)](https://mikrotik.com)
@@ -10,7 +10,7 @@
 
 ---
 
-## 📋 Table des matières
+## Table des matières
 
 - [Vue d'ensemble](#-vue-densemble)
 - [Architecture réseau](#-architecture-réseau)
@@ -29,7 +29,7 @@
 
 ---
 
-## 🎯 Vue d'ensemble
+## Vue d'ensemble
 
 Ce projet démontre la mise en place d'une **infrastructure réseau d'entreprise** complète dans un environnement virtualisé EVE-NG, avec :
 
@@ -40,7 +40,7 @@ Ce projet démontre la mise en place d'une **infrastructure réseau d'entreprise
 - ✅ **Chiffrement AES-256** du trafic inter-sites
 - ✅ **Architecture Cisco + MikroTik** hybride
 
-### 🎓 Objectifs pédagogiques
+### Objectifs pédagogiques
 
 - Maîtriser la configuration des routeurs **MikroTik RouterOS**
 - Comprendre la mise en œuvre de **VPN IPsec site-to-site**
@@ -51,7 +51,7 @@ Ce projet démontre la mise en place d'une **infrastructure réseau d'entreprise
 
 ---
 
-## 🏗️ Architecture réseau
+## Architecture réseau
 
 ![Topologie réseau](1%20-%20Docs/Topologie.png)
 
@@ -82,7 +82,7 @@ Ce projet démontre la mise en place d'une **infrastructure réseau d'entreprise
 
 ---
 
-## 🛠️ Prérequis
+## Prérequis
 
 ### Logiciels requis
 - **EVE-NG** (Community ou Professional Edition)
@@ -105,25 +105,25 @@ Ce projet démontre la mise en place d'une **infrastructure réseau d'entreprise
 
 ---
 
-## ⚡ Fonctionnalités
+## Fonctionnalités
 
 ### Sécurité
-- 🔒 Tunnel VPN IPsec chiffré (AES-256)
-- 🛡️ Règles de pare-feu MikroTik
-- 🔑 Authentification par clé pré-partagée (PSK)
-- 🚫 Isolation des VLANs par défaut
+- Tunnel VPN IPsec chiffré (AES-256)
+- Règles de pare-feu MikroTik
+- Authentification par clé pré-partagée (PSK)
+- Isolation des VLANs par défaut
 
 ### Services réseau
-- 📡 Serveur DHCP multi-pool (6 pools au total)
-- 🌐 DNS forwarding (Google DNS: 8.8.8.8)
-- 🔄 Routage statique inter-sites
-- 🏷️ VLAN tagging (802.1Q)
+- Serveur DHCP multi-pool (6 pools au total)
+- DNS forwarding (Google DNS: 8.8.8.8)
+- Routage statique inter-sites
+- VLAN tagging (802.1Q)
 
 ### Qualité & Performance
-- ⚙️ MTU optimisé (1400 bytes) pour éviter la fragmentation
-- 📊 Synchronisation NTP
-- 📝 Logs IPsec détaillés
-- 🎯 Routes statiques optimisées
+- MTU optimisé (1400 bytes) pour éviter la fragmentation
+- Synchronisation NTP
+- Logs IPsec détaillés
+- Routes statiques optimisées
 
 ---
 
@@ -158,7 +158,7 @@ VPN_MIKROTIK/
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1. Cloner le dépôt
 
@@ -192,13 +192,13 @@ cd MikroTik_VPN_Site_To_Site
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Ordre de configuration recommandé
 
 ![Ordre de configuration](1%20-%20Docs/Ordre_de_configuration.png)
 
-### 🔧 Configuration rapide (méthode copy-paste)
+### Configuration rapide (méthode copy-paste)
 
 #### **Étape 1 : Routeur Site A (Mikrotik1)**
 
@@ -306,7 +306,7 @@ VPCS> ping 10.10.40.200
 
 ---
 
-## 🔍 Captures réseau
+## Captures réseau
 
 ### Analyse du trafic IPsec avec Wireshark
 
@@ -335,7 +335,7 @@ tcpdump -i eth1 -w /tmp/vpn-traffic.pcap
 
 ---
 
-## 📊 Résultats
+## Résultats
 
 ### ✅ Validation complète
 
@@ -352,7 +352,7 @@ tcpdump -i eth1 -w /tmp/vpn-traffic.pcap
 | **Firewall** | ✅ | 8 règles actives par routeur |
 | **NAT Bypass** | ✅ | Trafic VPN exempté du masquerade |
 
-### 📈 Performances
+### Performances
 
 - **Latence inter-site** : ~70-80 ms (acceptable en lab)
 - **Bande passante** : Non limitée (lab virtuel)
@@ -361,7 +361,7 @@ tcpdump -i eth1 -w /tmp/vpn-traffic.pcap
 
 ---
 
-## 🐛 Dépannage
+## Dépannage
 
 ### Problème : Le tunnel IPsec ne s'établit pas
 
@@ -447,13 +447,13 @@ interface GigabitEthernet0/0
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 ### Documents inclus
-- 📘 **1 - Docs/Doc_Technique.pdf** : Architecture et principes théoriques
-- 📗 **1 - Docs/Guide_de_configuration.pdf** : Guide pas-à-pas avec toutes les commandes
-- 🖼️ **1 - Docs/Topologie.png** : Schéma réseau complet
-- 📋 **1 - Docs/Ordre_de_configuration.png** : Séquence de configuration recommandée
+- **1 - Docs/Doc_Technique.pdf** : Architecture et principes théoriques
+- **1 - Docs/Guide_de_configuration.pdf** : Guide pas-à-pas avec toutes les commandes
+- **1 - Docs/Topologie.png** : Schéma réseau complet
+- **1 - Docs/Ordre_de_configuration.png** : Séquence de configuration recommandée
 
 ### Ressources externes
 - [MikroTik Wiki - IPsec](https://wiki.mikrotik.com/wiki/Manual:IP/IPsec)
@@ -483,24 +483,17 @@ show mac address-table # Voir les MACs apprises
 
 ## 👤 Auteur
 
-**Nelson Bandos**  
-📧 Email : [nelson.bandos@proton.me](mailto:nelson.bandos@proton.me)  
-🔗 GitHub : [@Nelson2410](https://github.com/Nelson2410)  
-📅 Date : Janvier 2026  
-📍 Localisation : Abidjan, Côte d'Ivoire
+**Nelson Bandos**   
+GitHub : [@Nelson2410](https://github.com/Nelson2410)  
+Date : Janvier 2026  
 
 ### À propos
 Passionné de réseaux et de cybersécurité, ce projet fait partie de mon parcours d'apprentissage des technologies d'infrastructure réseau et de sécurisation des communications inter-sites.
 
 ---
 
-## 📝 Licence
 
-Ce projet est sous licence **MIT** - voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
----
-
-## 🙏 Remerciements
+## Remerciements
 
 - **MikroTik** pour RouterOS et la documentation
 - **Cisco** pour les switches et IOS
@@ -520,7 +513,7 @@ Ce projet est sous licence **MIT** - voir le fichier [LICENSE](LICENSE) pour plu
 
 ---
 
-## 📞 Support
+## Support
 
 Pour toute question ou problème :
 1. Ouvrir une [issue GitHub](https://github.com/Nelson2410/MikroTik_VPN_Site_To_Site/issues)
@@ -531,7 +524,7 @@ Pour toute question ou problème :
 
 <div align="center">
 
-**⭐ Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile ! ⭐**
+** Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile ! ⭐**
 
 Nelson Bandos | Janvier 2026
 
