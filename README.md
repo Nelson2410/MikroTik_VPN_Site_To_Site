@@ -524,7 +524,7 @@ Pour toute question ou problème :
 
 <div align="center">
 
-** Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile ! ⭐**
+**Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile ! ⭐**
 
 Nelson Bandos | Janvier 2026
 
